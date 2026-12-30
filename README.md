@@ -1,12 +1,16 @@
 # NLP Text Prediction
 
+[![Live Demo on Azure](https://img.shields.io/badge/Live_Demo-Azure_Container_Apps-0078D4?style=for-the-badge)](https://nlp-text-prediction-app.nicehill-20e3b8d0.francecentral.azurecontainerapps.io/)
+
+**[Try the live app](https://nlp-text-prediction-app.nicehill-20e3b8d0.francecentral.azurecontainerapps.io/)** · Choose **Positive** and **Compare both** to see how the LSTM and MLP rate the same review. For a multilabel example, open **PubMed subjects** and try **Diabetes**. The first visit after an idle period may take longer while the container starts.
+
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.7.2-28566D?logo=scikitlearn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-2.20-DF6100?logo=tensorflow&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.69-BB3441?logo=streamlit&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-linux%2Famd64-1769A6?logo=docker&logoColor=white)
 
-**How much does word order help predict a reviewer's rating?** On 9,473 Yelp reviews, an LSTM using the last 50 known words achieved **0.4777 stars of mean absolute error**. A multilayer perceptron (MLP) using average word vectors scored 0.5149. The difference depends on which reviews you care about most.
+**Which model predicts Yelp ratings most accurately?** On 9,473 Yelp reviews, an LSTM using the last 50 known words achieved **0.4777 stars of mean absolute error**. A multilayer perceptron (MLP) using average word vectors scored 0.5149. The ranking changes when each star rating receives equal weight.
 
 A second experiment applies sequence modeling to **14 overlapping PubMed subjects**. The Streamlit app lets you compare the rating models on your own text and see how changing a classification threshold affects the labels assigned to an abstract.
 
@@ -131,7 +135,7 @@ ruff check app src tests
 ruff format --check app src tests
 ```
 
-The full Linux image was tested locally with both rating models and the PubMed classifier. **Azure Container Apps is the planned deployment target.** The [Azure guide](docs/azure.md) covers the report-only image, private model image, registry access and release checks.
+The [live demo](https://nlp-text-prediction-app.nicehill-20e3b8d0.francecentral.azurecontainerapps.io/) runs on **Azure Container Apps** in France Central. Azure pulls a private Docker image from **GitHub Container Registry (GHCR)** containing both Yelp models and the PubMed classifier. Releases are manual and independent of GitHub Actions. The [deployment guide](docs/azure.md) explains how to build, publish and verify a release.
 
 ## Author
 
