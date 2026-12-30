@@ -135,4 +135,4 @@ The full Linux image was tested locally with both rating models and the PubMed c
 
 ## Author
 
-**Mostafa Harmoush** · This project grew out of an academic NLP assignment. I extended the experiments into a [modular Python codebase](src/), a [Streamlit application](app/), reproducible evaluation reports and a tested Docker image. See the [roadmap](ROADMAP.md) for remaining work.
+**Mostafa Harmoush** · This project grew out of an academic NLP assignment. I extended the experiments into a [modular Python codebase](src/), a [Streamlit application](app/), reproducible evaluation reports and a tested Docker image.
