@@ -1,0 +1,8 @@
+# Full training environment · Python 3.12
+-r requirements/models.txt
+iterative-stratification==0.1.9
+
+# Jupyter
+notebook==7.7.0
+ipykernel==7.4.0
+ipython==9.19.1

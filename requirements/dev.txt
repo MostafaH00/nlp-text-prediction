@@ -1,0 +1,4 @@
+-r base.txt
+pytest==8.4.2
+ruff==0.14.10
+streamlit==1.69.0

@@ -1,0 +1,32 @@
+Features,Model,MAE,Training (s),Prediction (s)
+Yelp sequences,LSTM,0.4777,366.19,5.17
+Google News sequences,LSTM,0.5008,320.58,6.04
+Raw text pipeline,MLP,0.5149,29.27,6.03
+Yelp mean,MLP,0.5202,12.2383,0.0233
+Yelp TF-IDF,MLP,0.5239,13.8398,0.0064
+Google mean,MLP,0.5345,32.2019,0.1183
+TF-IDF + SVD,MLP,0.5526,22.8328,0.0141
+Selected counts,MLP,0.5594,48.8501,0.0136
+BoW,MLP,0.5633,631.6161,0.1531
+Google TF-IDF,MLP,0.5757,20.4869,0.0176
+TF-IDF,MLP,0.5919,437.8370,0.0280
+Selected counts + SVD,MLP,0.6462,10.5604,0.0052
+Yelp mean,Random Forest,0.6638,108.7076,0.1920
+Yelp TF-IDF,Random Forest,0.6777,111.8269,0.2190
+Yelp mean,KNN,0.6806,0.0228,11.8703
+Yelp TF-IDF,KNN,0.6895,0.0053,14.0041
+TF-IDF + SVD,Random Forest,0.7164,108.2218,0.1805
+BoW,Random Forest,0.7364,427.7154,0.3338
+Selected counts,Random Forest,0.7367,198.0054,0.1543
+TF-IDF,Random Forest,0.7387,451.0240,0.3063
+Google mean,Random Forest,0.7639,293.8522,0.2241
+TF-IDF + SVD,KNN,0.7878,0.0091,12.7002
+Google mean,KNN,0.7935,0.0193,19.6067
+Selected counts,KNN,0.8208,0.0092,31.1476
+Google TF-IDF,Random Forest,0.8380,303.6893,0.2303
+Selected counts + SVD,Random Forest,0.8393,112.9781,0.1950
+Google TF-IDF,KNN,0.8538,0.0190,19.7948
+BoW,KNN,0.8554,1.8413,46.8555
+Selected counts + SVD,KNN,0.8768,0.0057,13.6861
+TF-IDF,KNN,0.8891,0.0146,34.1769
+Constant,Median,1.1153,,

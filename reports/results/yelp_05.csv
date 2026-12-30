@@ -1,0 +1,2 @@
+Features,Model,MAE,Continuous MAE,Training (s),Prediction (s)
+Google News sequences,LSTM,0.5007917238467222,0.5271323323249817,351.5643987003714,6.6393717005848885

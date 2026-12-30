@@ -1,0 +1,2 @@
+Features,Model,MAE,Continuous MAE,Training (s),Prediction (s)
+Yelp sequences,LSTM,0.47767338752243216,0.5088462829589844,353.4464788008481,5.365723599679768

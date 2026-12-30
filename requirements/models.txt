@@ -1,0 +1,5 @@
+-r base.txt
+gensim==4.4.0
+tensorflow-cpu==2.20.0 ; sys_platform == "linux" and platform_machine == "x86_64"
+tensorflow==2.20.0 ; sys_platform != "linux" or platform_machine != "x86_64"
+keras==3.16.0
